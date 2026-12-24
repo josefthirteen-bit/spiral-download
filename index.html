@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spiral — Download</title>
+<meta name="description" content="Scarica Spiral. Entra nel loop, vivi fuori dagli schemi.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{min-height:100svh;display:flex;align-items:center;justify-content:center;
+       background:#07030f;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+       padding:24px;text-align:center}
+  main{max-width:420px;width:100%}
+  .spiral{width:120px;height:120px;margin:0 auto 18px;animation:spin 9s linear infinite;
+          filter:drop-shadow(0 0 18px rgba(168,85,247,.85))}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){.spiral{animation:none}}
+  h1{font-size:44px;letter-spacing:.14em;font-weight:800}
+  .slogan{margin:10px 0 6px;color:#c4b5fd;font-size:17px}
+  .desc{color:#a1a1aa;font-size:14px;margin-bottom:30px}
+  a.btn{display:block;text-decoration:none;color:#fff;background:#7c3aed;
+        border:1px solid #a855f7;border-radius:16px;padding:16px 20px;margin:12px 0;
+        font-size:17px;font-weight:700;box-shadow:0 0 22px rgba(124,58,237,.45)}
+  a.btn:active{background:#6d28d9}
+  a.btn small{display:block;font-weight:400;font-size:13px;color:#e9d5ff;margin-top:3px}
+  footer{margin-top:34px;color:#71717a;font-size:12px}
+</style>
+</head>
+<body>
+<main>
+  <svg class="spiral" viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M50 50 m0 -4 a4 4 0 0 1 4 4 a8 8 0 0 1 -8 8 a14 14 0 0 1 -14 -14
+             a21 21 0 0 1 21 -21 a29 29 0 0 1 29 29 a38 38 0 0 1 -38 38"
+          fill="none" stroke="#a855f7" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+  <h1>SPIRAL</h1>
+  <p class="slogan">Entra nel loop · Vivi fuori dagli schemi</p>
+  <p class="desc">Il social per qualsiasi stile e musica.</p>
+
+  <a class="btn" href="https://github.com/josefthirteen-bit/spiral-download/releases/download/spiral-android-1.0.80/Spiral.apk">
+    Scarica per Android<small>Versione 1.0.80</small>
+  </a>
+  <a class="btn" href="https://github.com/josefthirteen-bit/spiral-download/releases/download/spiral-ios-1.0152-build172/Spiral-iPhone-1.0152-build172-unsigned.ipa">
+    Scarica per iPhone<small>Versione 1.0152 · build 172 · iOS 15 o successivo</small>
+  </a>
+
+  <footer>Spiral 🌀</footer>
+</main>
+</body>
+</html>
