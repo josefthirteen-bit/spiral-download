@@ -1,1 +1,117 @@
-{"repo": {"timestamp": 1798369127000, "version": 20002, "name": "Spiral Official", "icon": "icon.png", "address": "https://spiral-ccq.pages.dev/fdroid/repo", "description": "Repository ufficiale Spiral di Spiralstartup. Entra nel loop."}, "requests": {"install": [], "uninstall": []}, "apps": [{"antiFeatures": ["NonFreeNet"], "authorEmail": "spiralstartup.app@gmail.com", "authorName": "Spiralstartup", "categories": ["Internet", "Social"], "suggestedVersionName": "1.0.80", "suggestedVersionCode": "126", "description": "Spiral e' un social per ogni stile, musica e categoria. Entra nel loop e\nvivi fuori dagli schemi. Post, storie, SpiReel, Esplora e Per Te, community,\nchat con vocali/foto/video, live, chiamate, Match con filtri, Blog, Note,\ndomande anonime con risposte pubbliche, Musica - Drop, Random facoltativo.\nRichiede account e connessione Internet. Area +18 separata, disattivata di\nbase, solo maggiorenni confermati con consenso esplicito; fuori da quell'area\ni contenuti sessuali non sono ammessi. Pagamenti/prelievi non attivi.", "issueTracker": "https://spiral-ccq.pages.dev/supporto", "license": "Proprietary", "summary": "Social viola neon: post, storie, chat, live, match e community.", "webSite": "https://spiral-ccq.pages.dev/downloads/", "added": 1798369123000, "icon": "dev.spiral.nativeproto.126.png", "packageName": "dev.spiral.nativeproto", "lastUpdated": 1798369123000, "localized": {"en-US": {"name": "Spiral"}}}], "packages": {"dev.spiral.nativeproto": [{"added": 1798369123000, "apkName": "dev.spiral.nativeproto_126.apk", "hash": "1ef01585872bbbaab0b43b62a4938bf6cbd1c5a455e2ffa2472bb708dd4d7c01", "hashType": "sha256", "minSdkVersion": 24, "nativecode": ["arm64-v8a", "armeabi-v7a", "x86", "x86_64"], "packageName": "dev.spiral.nativeproto", "sig": "6bf300212aeaa344942c7a2044e18acb", "signer": "0fd85a995960da66659ab0be8f9b92a6dc587d9e87cab82d86de8b6f0119d6eb", "size": 26584025, "targetSdkVersion": 34, "uses-permission": [["android.permission.INTERNET", null], ["android.permission.ACCESS_NETWORK_STATE", null], ["android.permission.CAMERA", null], ["android.permission.ACCESS_FINE_LOCATION", null], ["android.permission.ACCESS_COARSE_LOCATION", null], ["android.permission.RECORD_AUDIO", null], ["android.permission.MODIFY_AUDIO_SETTINGS", null], ["android.permission.POST_NOTIFICATIONS", null], ["android.permission.USE_FULL_SCREEN_INTENT", null], ["android.permission.FOREGROUND_SERVICE", null], ["android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION", null], ["com.google.android.c2dm.permission.RECEIVE", null]], "versionCode": 126, "versionName": "1.0.80"}]}}
+{
+  "repo": {
+    "timestamp": 1798852470000,
+    "version": 20002,
+    "name": "Spiral Official",
+    "icon": "icon.png",
+    "address": "https://josefthirteen-bit.github.io/spiral-download/fdroid/repo",
+    "description": "Repository ufficiale Spiral di Spiralstartup. Entra nel loop."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "antiFeatures": [
+        "NonFreeNet"
+      ],
+      "authorEmail": "spiralstartup.app@gmail.com",
+      "authorName": "Spiralstartup",
+      "categories": [
+        "Internet",
+        "Social"
+      ],
+      "suggestedVersionName": "1.0.81",
+      "suggestedVersionCode": "127",
+      "description": "Spiral e' un social per ogni stile, musica e categoria. Entra nel loop e\nvivi fuori dagli schemi. Post, storie, SpiReel, Esplora e Per Te, community,\nchat con vocali/foto/video, live, chiamate, Match con filtri, Blog, Note,\ndomande anonime con risposte pubbliche, Musica - Drop, Random facoltativo.\nRichiede account e connessione Internet. Area +18 separata, disattivata di\nbase, solo maggiorenni confermati con consenso esplicito; fuori da quell'area\ni contenuti sessuali non sono ammessi. Pagamenti/prelievi non attivi.",
+      "issueTracker": "https://spiral-ccq.pages.dev/supporto",
+      "license": "Proprietary",
+      "summary": "Social viola neon: post, storie, chat, live, match e community.",
+      "webSite": "https://spiral-ccq.pages.dev/downloads/",
+      "added": 1798852470000,
+      "icon": "dev.spiral.nativeproto.127.png",
+      "packageName": "dev.spiral.nativeproto",
+      "lastUpdated": 1798852470000,
+      "localized": {
+        "en-US": {
+          "name": "Spiral"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "dev.spiral.nativeproto": [
+      {
+        "added": 1798852470000,
+        "apkName": "dev.spiral.nativeproto_127.apk",
+        "hash": "5abce225cb7b195f643f8e51e52eb2cc2380558ab8dc6b19212d31c82953ceda",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "dev.spiral.nativeproto",
+        "sig": "6bf300212aeaa344942c7a2044e18acb",
+        "signer": "0fd85a995960da66659ab0be8f9b92a6dc587d9e87cab82d86de8b6f0119d6eb",
+        "size": 26584025,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.MODIFY_AUDIO_SETTINGS",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.USE_FULL_SCREEN_INTENT",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+            null
+          ],
+          [
+            "com.google.android.c2dm.permission.RECEIVE",
+            null
+          ]
+        ],
+        "versionCode": 127,
+        "versionName": "1.0.81"
+      }
+    ]
+  }
+}
